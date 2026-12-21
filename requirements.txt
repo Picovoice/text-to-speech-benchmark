@@ -8,7 +8,7 @@ numpy==1.26.0
 openai==2.9.0
 picollm==2.0.0
 psutil
-pvorca==3.0.0
+pvorca==4.0.0
 requests
 soundfile
 torch
